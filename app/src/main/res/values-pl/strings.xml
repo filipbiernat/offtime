@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Offtime</string>
+
+    <!-- Nazwy widgetów w liście wyboru -->
+    <string name="widget_name_bar">Offtime - Pasek</string>
+    <string name="widget_desc_bar">Kompaktowy pasek 4×1 z dwoma wierszami: noc i ostatnia przerwa</string>
+    <string name="widget_name_compact">Offtime - Kompaktowy</string>
+    <string name="widget_desc_compact">Minimalny układ 2×1 z czasem nocy i ostatniej przerwy</string>
+    <string name="widget_name_split">Offtime - Podzielony</string>
+    <string name="widget_desc_split">Układ 4×1 w dwóch kolumnach oddzielonych cienką linią</string>
+
+    <!-- Wspólne etykiety -->
+    <string name="label_night">Noc</string>
+    <string name="label_last">Ostatnia</string>
+    <string name="label_no_data">--</string>
+    <string name="label_no_access">Brak dostępu</string>
+    <string name="widget_tap_for_access">Dotknij, aby nadać dostęp</string>
+    <string name="label_recent_24h">Ostatnie 24 godziny</string>
+    <string name="label_empty_list">Brak zarejestrowanych przerw w ostatnich 24 godzinach.</string>
+    <string name="label_empty_no_access">Nadaj dostęp do statystyk użycia, aby odczytać historię blokad.</string>
+    <string name="label_using_screen_fallback">Tryb zapasowy ekran wł./wył. (brak zdarzeń blokady ekranu).</string>
+
+    <!-- Jednostki czasu -->
+    <string name="unit_hour">h</string>
+    <string name="unit_minute">m</string>
+    <string name="unit_less_than_min">&lt;1m</string>
+
+    <!-- Przyciski / akcje -->
+    <string name="action_refresh">Odśwież</string>
+    <string name="action_settings">Ustawienia</string>
+    <string name="action_grant_access">Nadaj dostęp</string>
+    <string name="action_save">Zapisz</string>
+    <string name="action_cancel">Anuluj</string>
+
+    <!-- Karta uprawnień -->
+    <string name="permission_title">Wymagany dostęp do użycia</string>
+    <string name="permission_body">Offtime odczytuje systemową historię blokad i odblokowań z UsageStats. Nie działa w tle w nocy i żadne dane nie opuszczają telefonu.</string>
+
+    <!-- Okno ustawień -->
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_min_last_label">Minimalny próg „Ostatnia”</string>
+    <string name="settings_night_window_label">Okno nocne (reguła środka)</string>
+    <string name="settings_night_start_label">Od</string>
+    <string name="settings_night_end_label">Do</string>
+    <string name="settings_night_hint">Jako Noc liczy się najdłuższa przerwa, której środek przypada w tym oknie.</string>
+    <string name="settings_language_label">Język</string>
+    <string name="lang_english">English</string>
+    <string name="lang_polish">Polski</string>
+    <string name="threshold_minutes_fmt">%1$dm</string>
+    <string name="hour_fmt">%1$02d:00</string>
+    <string name="settings_summary_fmt">Próg: %1$dm · Noc: %2$02d:00–%3$02d:00</string>
+    <string name="updated_at_fmt">Odświeżono %1$s</string>
+</resources>

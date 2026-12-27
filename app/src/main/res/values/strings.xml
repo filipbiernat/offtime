@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Offtime</string>
+
+    <!-- Widget names in system picker -->
+    <string name="widget_name_bar">Offtime - Bar</string>
+    <string name="widget_desc_bar">Compact 4×1 horizontal rows showing night and last lock interval</string>
+    <string name="widget_name_compact">Offtime - Compact</string>
+    <string name="widget_desc_compact">Minimal 2×1 stacked view with night and last duration</string>
+    <string name="widget_name_split">Offtime - Split</string>
+    <string name="widget_desc_split">Clean 4×1 two-column split for night and last interval</string>
+
+    <!-- Shared labels -->
+    <string name="label_night">Night</string>
+    <string name="label_last">Last</string>
+    <string name="label_no_data">--</string>
+    <string name="label_no_access">No access</string>
+    <string name="widget_tap_for_access">Tap to grant access</string>
+    <string name="label_recent_24h">Last 24 hours</string>
+    <string name="label_empty_list">No lock intervals recorded in the last 24 hours.</string>
+    <string name="label_empty_no_access">Grant Usage Access to read lock and unlock history.</string>
+    <string name="label_using_screen_fallback">Using screen on/off fallback (no lock screen events detected).</string>
+
+    <!-- Duration units -->
+    <string name="unit_hour">h</string>
+    <string name="unit_minute">m</string>
+    <string name="unit_less_than_min">&lt;1m</string>
+
+    <!-- Buttons / actions -->
+    <string name="action_refresh">Refresh</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_grant_access">Grant access</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Permission card -->
+    <string name="permission_title">Usage access required</string>
+    <string name="permission_body">Offtime reads Android\'s built-in lock/unlock history directly from UsageStats. Nothing runs in the background overnight and no data leaves your phone.</string>
+
+    <!-- Settings dialog -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_min_last_label">Minimum \"Last\" gap</string>
+    <string name="settings_night_window_label">Night window (midpoint rule)</string>
+    <string name="settings_night_start_label">From</string>
+    <string name="settings_night_end_label">To</string>
+    <string name="settings_night_hint">The longest lock interval whose midpoint falls within this window counts as Night.</string>
+    <string name="settings_language_label">Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_polish">Polski</string>
+    <string name="threshold_minutes_fmt">%1$dm</string>
+    <string name="hour_fmt">%1$02d:00</string>
+    <string name="settings_summary_fmt">Min last: %1$dm · Night: %2$02d:00–%3$02d:00</string>
+    <string name="updated_at_fmt">Updated %1$s</string>
+</resources>
