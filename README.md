@@ -15,6 +15,12 @@
   <img src="https://img.shields.io/badge/License-MIT-161619?style=flat-square&labelColor=26262A&color=F2F2F4" alt="MIT License" />
 </p>
 
+<p align="center">
+  <img src="assets/screenshot-widget.png" height="380" alt="Offtime home screen widgets (Compact, Split, and Bar)" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/screenshot-app.png" height="380" alt="Offtime 24-hour lock interval history screen" />
+</p>
+
 ---
 
 Most sleep trackers expect you to wear a watch or run microphone/accelerometer services all night. If all you want is a rough, zero-effort look at how long you slept or left your phone alone (e.g., while swimming), Android already records exact lock and unlock timestamps in `UsageStatsManager`.
